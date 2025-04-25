@@ -1,0 +1,60 @@
+<odoo>
+  <data>
+    <!-- explicit list view definition -->
+<!--
+    <record model="ir.ui.view" id="olc_assess.list">
+      <field name="name">olc_assess list</field>
+      <field name="model">olc_assess.olc_assess</field>
+      <field name="arch" type="xml">
+        <list>
+          <field name="name"/>
+          <field name="value"/>
+          <field name="value2"/>
+        </list>
+      </field>
+    </record>
+-->
+
+    <!-- actions opening views on models -->
+<!--
+    <record model="ir.actions.act_window" id="olc_assess.action_window">
+      <field name="name">olc_assess window</field>
+      <field name="res_model">olc_assess.olc_assess</field>
+      <field name="view_mode">list,form</field>
+    </record>
+-->
+
+    <!-- server action to the one above -->
+<!--
+    <record model="ir.actions.server" id="olc_assess.action_server">
+      <field name="name">olc_assess server</field>
+      <field name="model_id" ref="model_olc_assess_olc_assess"/>
+      <field name="state">code</field>
+      <field name="code">
+        action = {
+          "type": "ir.actions.act_window",
+          "view_mode": "list,form",
+          "res_model": model._name,
+        }
+      </field>
+    </record>
+-->
+
+    <!-- Top menu item -->
+<!--
+    <menuitem name="olc_assess" id="olc_assess.menu_root"/>
+-->
+    <!-- menu categories -->
+<!--
+    <menuitem name="Menu 1" id="olc_assess.menu_1" parent="olc_assess.menu_root"/>
+    <menuitem name="Menu 2" id="olc_assess.menu_2" parent="olc_assess.menu_root"/>
+-->
+    <!-- actions -->
+<!--
+    <menuitem name="List" id="olc_assess.menu_1_list" parent="olc_assess.menu_1"
+              action="olc_assess.action_window"/>
+    <menuitem name="Server to list" id="olc_assess" parent="olc_assess.menu_2"
+              action="olc_assess.action_server"/>
+-->
+  </data>
+</odoo>
